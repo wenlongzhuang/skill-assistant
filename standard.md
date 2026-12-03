@@ -1,7 +1,8 @@
-# CodingSkill.md —— 项目开发通用操作规程
+# standard.md —— 项目开发通用操作规程
 
 > 本文由 `skill-assistant`（DSH 会话级技能栏插件）的实际开发过程复盘提炼而成。
 > 每一条规则背后都有一次真实的翻车，标注 `【教训】` 的是被踩过的坑。
+> 可执行版本见 [StandardFlow.md](./StandardFlow.md)。
 
 ---
 
