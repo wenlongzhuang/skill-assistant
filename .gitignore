@@ -1,0 +1,6 @@
+# 沙箱权限诊断报告（本机生成，不跟踪）
+.acl-reports/
+
+# 一次性排查脚本产物
+scripts/probe-*.txt
+scripts/packages.txt

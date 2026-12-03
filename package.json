@@ -1,0 +1,34 @@
+{
+  "name": "skill-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Per-session skill manager panel for the DSH Web GUI: drag skills into a session list, annotate them, and switch each one on or off.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/core.test.js && node test/client-inline.test.js",
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

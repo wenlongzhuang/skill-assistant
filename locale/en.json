@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skill assistant",
+    "description": "Adds a collapsible Skill assistant pill above the composer. Open it to see every skill on this machine, drag one into the This session column (or press +), reorder by dragging, write notes, and switch each skill on or off. The list is stored per session; reopening the session or reloading the page restores it. Turning a skill off keeps it out of this turn's skill catalog, the skill tool, and the / menu — it also hides it from the model. Turning the plugin off removes the panel and the filtering; your saved lists stay on disk.",
+    "detail": "docs/DETAIL.md"
+  }
+}
